@@ -8,4 +8,5 @@
     BOT_AFT_LEN // after the trigger how long should you clip more (before trigger = total len - after leb)
     BOT_MAX_VOLUME // average volume to trigger the clipping over the span of THR seconds
     BOT_MODEL_DIR // Directory from which the bot will fetch voice recognition model (don't set to disable voice recognition, set to "." for working directory)
+    BOT_SOUNDBOARD // Id of the soundboard you'd like to play when it starts clipping
 
